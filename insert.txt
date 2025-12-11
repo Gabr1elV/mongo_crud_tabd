@@ -1,0 +1,60 @@
+node index.js autor criar "{\"nome\":\"Jorge Luis Borges\", \"dataNascimento\":\"1899-08-24\", \"nacionalidade\":\"Argentino\"}"
+node index.js livro criar "{\"titulo\":\"Ficciones\", \"autor\":\"Jorge Luis Borges\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1944, \"genero\":\"Conto\", \"isbn\":\"BORGES001\"}"
+node index.js livro criar "{\"titulo\":\"O Aleph\", \"autor\":\"Jorge Luis Borges\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1949, \"genero\":\"Conto\", \"isbn\":\"BORGES002\"}"
+
+node index.js autor criar "{\"nome\":\"Gabriel García Márquez\", \"dataNascimento\":\"1927-03-06\", \"nacionalidade\":\"Colombiano\"}"
+node index.js livro criar "{\"titulo\":\"Cem Anos de Solidão\", \"autor\":\"Gabriel García Márquez\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1967, \"genero\":\"Realismo Mágico\", \"isbn\":\"GGM001\"}"
+node index.js livro criar "{\"titulo\":\"O Amor nos Tempos do Cólera\", \"autor\":\"Gabriel García Márquez\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1985, \"genero\":\"Romance\", \"isbn\":\"GGM002\"}"
+
+node index.js autor criar "{\"nome\":\"Clarice Lispector\", \"dataNascimento\":\"1920-12-10\", \"nacionalidade\":\"Brasileira\"}"
+node index.js livro criar "{\"titulo\":\"A Hora da Estrela\", \"autor\":\"Clarice Lispector\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1977, \"genero\":\"Romance\", \"isbn\":\"CLARICE001\"}"
+node index.js livro criar "{\"titulo\":\"Perto do Coração Selvagem\", \"autor\":\"Clarice Lispector\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1943, \"genero\":\"Romance\", \"isbn\":\"CLARICE002\"}"
+
+node index.js autor criar "{\"nome\":\"José Saramago\", \"dataNascimento\":\"1922-11-16\", \"nacionalidade\":\"Português\"}"
+node index.js livro criar "{\"titulo\":\"Ensaio sobre a Cegueira\", \"autor\":\"José Saramago\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1995, \"genero\":\"Romance\", \"isbn\":\"SARAMAGO001\"}"
+node index.js livro criar "{\"titulo\":\"Memorial do Convento\", \"autor\":\"José Saramago\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1982, \"genero\":\"Romance Histórico\", \"isbn\":\"SARAMAGO002\"}"
+
+node index.js autor criar "{\"nome\":\"Franz Kafka\", \"dataNascimento\":\"1883-07-03\", \"nacionalidade\":\"Tcheco\"}"
+node index.js livro criar "{\"titulo\":\"A Metamorfose\", \"autor\":\"Franz Kafka\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1915, \"genero\":\"Ficção\", \"isbn\":\"KAFKA001\"}"
+node index.js livro criar "{\"titulo\":\"O Processo\", \"autor\":\"Franz Kafka\", \"autorId\":\"<id_do_autor>\", \"anoPublicificacao\":1925, \"genero\":\"Romance\", \"isbn\":\"KAFKA002\"}"
+
+node index.js autor criar "{\"nome\":\"Jane Austen\", \"dataNascimento\":\"1775-12-16\", \"nacionalidade\":\"Britânica\"}"
+node index.js livro criar "{\"titulo\":\"Orgulho e Preconceito\", \"autor\":\"Jane Austen\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1813, \"genero\":\"Romance\", \"isbn\":\"AUSTEN001\"}"
+node index.js livro criar "{\"titulo\":\"Razão e Sensibilidade\", \"autor\":\"Jane Austen\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1811, \"genero\":\"Romance\", \"isbn\":\"AUSTEN002\"}"
+
+node index.js autor criar "{\"nome\":\"Ernest Hemingway\", \"dataNascimento\":\"1899-07-21\", \"nacionalidade\":\"Americano\"}"
+node index.js livro criar "{\"titulo\":\"O Velho e o Mar\", \"autor\":\"Ernest Hemingway\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1952, \"genero\":\"Ficção\", \"isbn\":\"HEMINGWAY001\"}"
+node index.js livro criar "{\"titulo\":\"Por Quem os Sinos Dobram\", \"autor\":\"Ernest Hemingway\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1940, \"genero\":\"Romance\", \"isbn\":\"HEMINGWAY002\"}"
+
+node index.js autor criar "{\"nome\":\"Fyodor Dostoiévski\", \"dataNascimento\":\"1821-11-11\", \"nacionalidade\":\"Russo\"}"
+node index.js livro criar "{\"titulo\":\"Crime e Castigo\", \"autor\":\"Fyodor Dostoiévski\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1866, \"genero\":\"Romance\", \"isbn\":\"DOST001\"}"
+node index.js livro criar "{\"titulo\":\"Os Irmãos Karamázov\", \"autor\":\"Fyodor Dostoiévski\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1880, \"genero\":\"Romance\", \"isbn\":\"DOST002\"}"
+
+node index.js autor criar "{\"nome\":\"Virginia Woolf\", \"dataNascimento\":\"1882-01-25\", \"nacionalidade\":\"Britânica\"}"
+node index.js livro criar "{\"titulo\":\"Mrs. Dalloway\", \"autor\":\"Virginia Woolf\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1925, \"genero\":\"Romance\", \"isbn\":\"WOOLF001\"}"
+node index.js livro criar "{\"titulo\":\"Ao Farol\", \"autor\":\"Virginia Woolf\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1927, \"genero\":\"Romance\", \"isbn\":\"WOOLF002\"}"
+
+node index.js autor criar "{\"nome\":\"Haruki Murakami\", \"dataNascimento\":\"1949-01-12\", \"nacionalidade\":\"Japonês\"}"
+node index.js livro criar "{\"titulo\":\"Kafka à Beira-Mar\", \"autor\":\"Haruki Murakami\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":2002, \"genero\":\"Romance\", \"isbn\":\"MURAKAMI001\"}"
+node index.js livro criar "{\"titulo\":\"1Q84\", \"autor\":\"Haruki Murakami\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":2009, \"genero\":\"Romance\", \"isbn\":\"MURAKAMI002\"}"
+
+node index.js autor criar "{\"nome\":\"Leo Tolstói\", \"dataNascimento\":\"1828-09-09\", \"nacionalidade\":\"Russo\"}"
+node index.js livro criar "{\"titulo\":\"Guerra e Paz\", \"autor\":\"Leo Tolstói\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1869, \"genero\":\"Romance Histórico\", \"isbn\":\"TOLSTOI001\"}"
+node index.js livro criar "{\"titulo\":\"Anna Kariênina\", \"autor\":\"Leo Tolstói\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1877, \"genero\":\"Romance\", \"isbn\":\"TOLSTOI002\"}"
+
+node index.js autor criar "{\"nome\":\"Isabel Allende\", \"dataNascimento\":\"1942-08-02\", \"nacionalidade\":\"Chilena\"}"
+node index.js livro criar "{\"titulo\":\"A Casa dos Espíritos\", \"autor\":\"Isabel Allende\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1982, \"genero\":\"Realismo Mágico\", \"isbn\":\"ALLENDE001\"}"
+node index.js livro criar "{\"titulo\":\"Eva Luna\", \"autor\":\"Isabel Allende\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1987, \"genero\":\"Romance\", \"isbn\":\"ALLENDE002\"}"
+
+node index.js autor criar "{\"nome\":\"Albert Camus\", \"dataNascimento\":\"1913-11-07\", \"nacionalidade\":\"Francês\"}"
+node index.js livro criar "{\"titulo\":\"O Estrangeiro\", \"autor\":\"Albert Camus\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1942, \"genero\":\"Filosofia\", \"isbn\":\"CAMUS001\"}"
+node index.js livro criar "{\"titulo\":\"A Peste\", \"autor\":\"Albert Camus\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1947, \"genero\":\"Romance\", \"isbn\":\"CAMUS002\"}"
+
+node index.js autor criar "{\"nome\":\"George Orwell\", \"dataNascimento\":\"1903-06-25\", \"nacionalidade\":\"Britânico\"}"
+node index.js livro criar "{\"titulo\":\"1984\", \"autor\":\"George Orwell\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1949, \"genero\":\"Distopia\", \"isbn\":\"ORWELL001\"}"
+node index.js livro criar "{\"titulo\":\"A Revolução dos Bichos\", \"autor\":\"George Orwell\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1945, \"genero\":\"Sátira Política\", \"isbn\":\"ORWELL002\"}"
+
+node index.js autor criar "{\"nome\":\"Agatha Christie\", \"dataNascimento\":\"1890-09-15\", \"nacionalidade\":\"Britânica\"}"
+node index.js livro criar "{\"titulo\":\"Assassinato no Expresso do Oriente\", \"autor\":\"Agatha Christie\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1934, \"genero\":\"Mistério\", \"isbn\":\"AGATHA001\"}"
+node index.js livro criar "{\"titulo\":\"O Assassinato de Roger Ackroyd\", \"autor\":\"Agatha Christie\", \"autorId\":\"<id_do_autor>\", \"anoPublicacao\":1926, \"genero\":\"Mistério\", \"isbn\":\"AGATHA002\"}"
+
